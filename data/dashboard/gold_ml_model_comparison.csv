@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,accuracy,precision,recall,f1_score,train_time_sec,tp,fp,tn,fn
+Gradient-Boosted Trees (GBT),0.9304,0.4968,0.8976,0.3369,0.8687,0.4855,215.11,13328,26232,234171,2014
+Random Forest,0.9237,0.467,0.9118,0.3713,0.8436,0.5157,56.23,12943,21915,238488,2399
+Logistic Regression,0.8992,0.3837,0.9118,0.3711,0.8436,0.5155,49.98,12943,21932,238471,2399

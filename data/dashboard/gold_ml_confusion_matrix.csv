@@ -1,0 +1,5 @@
+model,actual,predicted,count,cell
+Gradient-Boosted Trees (GBT),Purchase (1),Purchase (1),13328,TP
+Gradient-Boosted Trees (GBT),No Purchase (0),Purchase (1),26232,FP
+Gradient-Boosted Trees (GBT),No Purchase (0),No Purchase (0),234171,TN
+Gradient-Boosted Trees (GBT),Purchase (1),No Purchase (0),2014,FN

@@ -1,0 +1,2 @@
+total_events,total_views,total_carts,total_purchases,approx_unique_users,approx_unique_sessions,approx_unique_products,total_revenue,avg_order_item_price,view_to_cart_pct,cart_to_purchase_pct,overall_conversion_pct,cart_abandonment_pct
+67213463,63370834,2925699,916930,3759890,13695173,189469,275193080.81,300.12,4.62,31.34,1.45,68.66

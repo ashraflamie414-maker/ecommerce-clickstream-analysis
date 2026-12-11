@@ -1,0 +1,16 @@
+model,feature,importance
+Gradient-Boosted Trees (GBT),has_cart,0.755187
+Gradient-Boosted Trees (GBT),pre_purchase_duration_sec,0.065323
+Gradient-Boosted Trees (GBT),session_start_hour,0.042326
+Gradient-Boosted Trees (GBT),price_spread,0.038748
+Gradient-Boosted Trees (GBT),cart_to_view_ratio,0.016869
+Gradient-Boosted Trees (GBT),is_weekend,0.015389
+Gradient-Boosted Trees (GBT),view_count,0.013744
+Gradient-Boosted Trees (GBT),avg_price_browsed,0.012587
+Gradient-Boosted Trees (GBT),max_price_browsed,0.012087
+Gradient-Boosted Trees (GBT),primary_category_vec_electronics,0.009014
+Gradient-Boosted Trees (GBT),primary_category_vec_unknown,0.007379
+Gradient-Boosted Trees (GBT),cart_count,0.003539
+Gradient-Boosted Trees (GBT),primary_category_vec_apparel,0.003237
+Gradient-Boosted Trees (GBT),primary_category_vec_furniture,0.000877
+Gradient-Boosted Trees (GBT),primary_category_vec_appliances,0.000816

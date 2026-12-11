@@ -1,0 +1,7 @@
+bucket_order,duration_bucket,session_count,converted_sessions,conversion_rate_pct
+1,0s (Single Event),4998046,3412,0.07
+2,1s - 1m,1904641,58122,3.05
+3,1m - 5m,3545279,359484,10.14
+4,5m - 15m,2108736,231596,10.98
+5,15m - 30m,680316,71638,10.53
+6,30m+,523074,48962,9.36
